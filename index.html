@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amigo Não Se Compra</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Feather Icons -->
+    <script src="https://unpkg.com/feather-icons"></script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <!-- Tailwind Config -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#FF6B6B',
+                        secondary: '#4ECDC4',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Custom Styles -->
+
+</head>
+
+<body class="bg-white text-gray-800">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-md py-4 sticky top-0 z-50">
+        <div class="container mx-auto px-4 flex justify-between items-center">
+            <a href="#" class="flex items-center space-x-2">
+                <i data-feather="heart" class="text-primary"></i>
+                <span class="text-xl font-bold text-primary">Amigo Não Se Compra</span>
+            </a>
+
+            <!-- Desktop Menu -->
+            <div class="hidden md:flex space-x-8">
+                <a href="#" class="text-gray-700 hover:text-primary transition">Home</a>
+                <a href="#adocao" class="text-gray-700 hover:text-primary transition">Adoção</a>
+                <a href="#ajudar" class="text-gray-700 hover:text-primary transition">Como Ajudar</a>
+                <a href="#contato" class="text-gray-700 hover:text-primary transition">Contato</a>
+            </div>
+
+            <!-- Mobile Menu Button -->
+            <button id="mobile-menu-button" class="md:hidden">
+                <i data-feather="menu"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Menu (hidden by default) -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white shadow-lg">
+            <a href="#"
+                class="mobile-menu-link block py-3 px-4 text-gray-700 hover:bg-gray-50 hover:text-primary transition">Home</a>
+            <a href="#adocao"
+                class="mobile-menu-link block py-3 px-4 text-gray-700 hover:bg-gray-50 hover:text-primary transition">Adoção</a>
+            <a href="#ajudar"
+                class="mobile-menu-link block py-3 px-4 text-gray-700 hover:bg-gray-50 hover:text-primary transition">Como
+                Ajudar</a>
+            <a href="#contato"
+                class="mobile-menu-link block py-3 px-4 text-gray-700 hover:bg-gray-50 hover:text-primary transition">Contato</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-gradient py-6">
+        <div class="container mx-auto px-4 flex flex-col md:flex-row items-center">
+            <div class="md:w-1/2 mb-10 md:mb-0 text-center md:text-left">
+                <h1 class="text-4xl md:text-5xl font-bold mb-6 text-gray-800">Adote, não compre!</h1>
+
+                <p class="text-lg mb-6 text-gray-600">Milhares de animais esperam por um lar cheio de amor. Seja a
+                    mudança que eles precisam.</p>
+
+                <h2 class="text-2xl md:text-3xl font-bold mb-6 mt-8 text-gray-800">Quem Somos</h2>
+
+                <p class="text-lg mb-8 text-gray-600"><p>O "Amigo Não Se Compra" é um projeto que nasceu do desejo de
+                    transformar a realidade dos animais de rua em Floriano - PI.  Idealizado por alunos do Curso Técnico
+                    de Desenvolvimento de Sistemas do IFPI, nosso objetivo é ser a ponte que conecta cães e gatos
+                    resgatados a lares cheios de amor e responsabilidade.</p><br>
+
+                    <p>Através desta plataforma, damos visibilidade a animais que foram retirados das ruas e hoje são
+                    cuidadosamente mantidos por protetores e voluntários parceiros. Acreditamos que a tecnologia é uma
+                    ferramenta poderosa para o bem e, com ela, buscamos não apenas encontrar uma nova família para cada
+                    pet, mas também conscientizar sobre a posse responsável e fomentar uma cultura de adoção e cuidado  com os animais.</p><br>
+                    
+                <div
+                    class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4 justify-center md:justify-start">
+                    <a href="#adocao"
+                        class="bg-primary hover:bg-opacity-90 text-white font-bold py-3 px-6 rounded-lg shadow-md transition text-center">
+                        Quero Adotar
+                    </a>
+                    <a href="#ajudar"
+                        class="border-2 border-secondary text-secondary hover:bg-secondary hover:text-white font-bold py-3 px-6 rounded-lg shadow-md transition text-center">
+                        Como Ajudar
+                    </a>
+                </div>
+            </div>
+            <div class="md:w-1/2 flex justify-center">
+                <div class="relative">
+                    <img src="img/pets.png" alt="Cachorro feliz"
+                        onerror="this.onerror=null;this.src='https://placehold.co/600x600/cccccc/ffffff?text=Pet+Feliz';"
+                        class="rounded-xl shadow-xl w-full max-w-md">
+                    <div class="absolute -bottom-6 -right-6 bg-white p-4 rounded-full shadow-lg">
+                        <i data-feather="heart" class="text-primary text-2xl paw-rotate"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold mb-4">Nossa Missão em Números</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">Trabalhamos diariamente para mudar a vida de animais
+                    abandonados</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-xl shadow-md text-center">
+                    <div class="text-5xl font-bold text-primary mb-4">1,200+</div>
+                    <h3 class="text-xl font-semibold mb-2">Animais Adotados</h3>
+                    <p class="text-gray-600">Encontraram um lar cheio de amor</p>
+                </div>
+                <div class="bg-white p-8 rounded-xl shadow-md text-center">
+                    <div class="text-5xl font-bold text-primary mb-4">500+</div>
+                    <h3 class="text-xl font-semibold mb-2">Castrações</h3>
+                    <p class="text-gray-600">Realizadas para controle populacional</p>
+                </div>
+                <div class="bg-white p-8 rounded-xl shadow-md text-center">
+                    <div class="text-5xl font-bold text-primary mb-4">24/7</div>
+                    <h3 class="text-xl font-semibold mb-2">Atendimento</h3>
+                    <p class="text-gray-600">Para resgates e emergências</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Adoption Section -->
+    <section id="adocao" class="py-16">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold mb-4">Amigos para Adoção</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">Conheça alguns dos nossos peludos que estão esperando por
+                    você</p>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Pet Card 1 -->
+                <div class="bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition">
+                    <img src="https://images.unsplash.com/photo-1561037404-61cd46aa615b?q=80&w=1170&auto=format&fit=crop"
+                        alt="Cachorro para adoção Thor"
+                        onerror="this.onerror=null;this.src='https://placehold.co/640x360/FF6B6B/FFFFFF?text=Thor';"
+                        class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Thor</h3>
+                        <div class="flex items-center mb-4">
+                            <span
+                                class="bg-primary bg-opacity-20 text-primary text-sm px-3 py-1 rounded-full mr-2">Macho</span>
+                            <span class="bg-secondary bg-opacity-20 text-secondary text-sm px-3 py-1 rounded-full">2
+                                anos</span>
+                        </div>
+                        <p class="text-gray-600 mb-4">Thor é um vira-lata cheio de energia que adora brincar e receber
+                            carinho.</p>
+                        <button
+                            class="w-full bg-primary hover:bg-opacity-90 text-white font-bold py-2 px-4 rounded-lg transition">
+                            Quero Conhecer
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Pet Card 2 -->
+                <div class="bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition">
+                    <img src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?q=80&w=1143&auto=format&fit=crop"
+                        alt="Gato para adoção Luna"
+                        onerror="this.onerror=null;this.src='https://placehold.co/640x360/4ECDC4/FFFFFF?text=Luna';"
+                        class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Luna</h3>
+                        <div class="flex items-center mb-4">
+                            <span
+                                class="bg-primary bg-opacity-20 text-primary text-sm px-3 py-1 rounded-full mr-2">Fêmea</span>
+                            <span class="bg-secondary bg-opacity-20 text-secondary text-sm px-3 py-1 rounded-full">1
+                                ano</span>
+                        </div>
+                        <p class="text-gray-600 mb-4">Luna é uma gatinha tranquila que adora um colo quentinho e sonecas
+                            ao sol.</p>
+                        <button
+                            class="w-full bg-primary hover:bg-opacity-90 text-white font-bold py-2 px-4 rounded-lg transition">
+                            Quero Conhecer
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Pet Card 3 -->
+                <div class="bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition">
+                    <img src="https://images.unsplash.com/photo-1533743983669-94fa5c4338ec?q=80&w=1092&auto=format&fit=crop"
+                        alt="Cachorro para adoção Bobby"
+                        onerror="this.onerror=null;this.src='https://placehold.co/640x360/FFD166/333333?text=Bobby';"
+                        class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Bobby</h3>
+                        <div class="flex items-center mb-4">
+                            <span
+                                class="bg-primary bg-opacity-20 text-primary text-sm px-3 py-1 rounded-full mr-2">Macho</span>
+                            <span class="bg-secondary bg-opacity-20 text-secondary text-sm px-3 py-1 rounded-full">4
+                                anos</span>
+                        </div>
+                        <p class="text-gray-600 mb-4">Bobby é um senhorzinho tranquilo que adora caminhadas leves e
+                            carinho.</p>
+                        <button
+                            class="w-full bg-primary hover:bg-opacity-90 text-white font-bold py-2 px-4 rounded-lg transition">
+                            Quero Conhecer
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-10">
+                <button
+                    class="border-2 border-primary text-primary hover:bg-primary hover:text-white font-bold py-3 px-8 rounded-lg shadow-md transition">
+                    Ver Todos os Animais
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section id="ajudar" class="py-20 bg-primary text-white">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold mb-6">Não pode adotar? Você ainda pode ajudar!</h2>
+            <p class="text-xl mb-8 max-w-3xl mx-auto">Existem várias formas de contribuir com nossa causa e fazer a
+                diferença na vida dos animais</p>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
+                <div class="bg-white bg-opacity-10 p-6 rounded-xl">
+                    <div
+                        class="bg-white bg-opacity-20 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i data-feather="dollar-sign" class="text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Doações</h3>
+                    <p class="opacity-90">Qualquer valor ajuda nos cuidados com os animais</p>
+                </div>
+                <div class="bg-white bg-opacity-10 p-6 rounded-xl">
+                    <div
+                        class="bg-white bg-opacity-20 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i data-feather="shopping-bag" class="text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Apadrinhamento</h3>
+                    <p class="opacity-90">Ajude um animal específico com seus custos</p>
+                </div>
+                <div class="bg-white bg-opacity-10 p-6 rounded-xl">
+                    <div
+                        class="bg-white bg-opacity-20 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i data-feather="users" class="text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Voluntariado</h3>
+                    <p class="opacity-90">Doe seu tempo e carinho aos nossos peludos</p>
+                </div>
+            </div>
+            <button
+                class="bg-white text-primary hover:bg-opacity-90 font-bold py-3 px-8 rounded-lg shadow-md transition">
+                Quero Ajudar
+            </button>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contato" class="bg-gray-900 text-white pt-16 pb-8">
+        <div class="container mx-auto px-4">
+            <!-- Grid ajustado para 3 colunas em telas médias e maiores -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12 mb-12">
+
+                <!-- Coluna 1: Logo e Social -->
+                <div>
+                    <div class="flex items-center space-x-2 mb-4">
+                        <i data-feather="heart" class="text-primary"></i>
+                        <span class="text-xl font-bold">Amigo Não Se Compra</span>
+                    </div>
+                    <p class="text-gray-400 mb-4">Promovendo a adoção consciente e o bem-estar animal desde 2025.</p>
+                    <div class="flex space-x-4">
+                        <a href="https://www.facebook.com/groups/324695954672186?locale=pt_BR" target="_blank"
+                            class="text-gray-400 hover:text-white transition"><i data-feather="facebook"></i></a>
+                        <a href="https://www.instagram.com/controledezoonosesfloriano/" target="_blank"
+                            class="text-gray-400 hover:text-white transition"><i data-feather="instagram"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white transition"><i data-feather="twitter"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white transition"><i data-feather="youtube"></i></a>
+                    </div>
+                </div>
+
+                <!-- Coluna 2: Links Rápidos -->
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Links Rápidos</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Home</a></li>
+                        <li><a href="#adocao" class="text-gray-400 hover:text-white transition">Adoção</a></li>
+                        <li><a href="#ajudar" class="text-gray-400 hover:text-white transition">Como Ajudar</a></li>
+                        <li><a href="#contato" class="text-gray-400 hover:text-white transition">Contato</a></li>
+                    </ul>
+                </div>
+
+                <!-- Coluna 3: Contato -->
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Contato</h3>
+                    <ul class="space-y-3">
+                        <li class="flex items-center text-gray-400">
+                            <i data-feather="mail" class="mr-3 h-4 w-4"></i>
+                            <span>contato@amigonaosecompra.com.br</span>
+                        </li>
+                        <li class="flex items-center text-gray-400">
+                            <i data-feather="phone" class="mr-3 h-4 w-4"></i>
+                            <span>(86) 99801-7727</span>
+                        </li>
+                        <li class="flex items-center text-gray-400">
+                            <i data-feather="map-pin" class="mr-3 h-4 w-4"></i>
+                            <span>Floriano, PI</span>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+            <div class="border-t border-gray-800 pt-8 text-center text-gray-500">
+                <p>&copy; 2025 Amigo Não Se Compra. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Initialize Feather Icons
+        feather.replace();
+
+        // --- Mobile Menu Logic ---
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const mobileMenuLinks = document.querySelectorAll('.mobile-menu-link');
+
+        // Toggle mobile menu visibility on button click
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Hide mobile menu when a link is clicked
+        mobileMenuLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+    </script>
+</body>
+
+</html>
